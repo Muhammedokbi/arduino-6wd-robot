@@ -1,6 +1,6 @@
 # 6 tekerlekli Arduino robot
 
-![Robotun genel görünümü](00_foto_1_genel.png)
+![Robotun genel görünümü](Genel_Fotograflar/00_foto_1_genel.png)
 
 6 sarı TT motorla yürüyen, süspansiyonsuz, 4 eksenli kollu ve kıskaçlı robot. HuskyLens şerit takibi için yere, ESP32-CAM ileriye bakar. Kablolar gövdenin ve kolun içinden geçer.
 
@@ -12,11 +12,22 @@
 
 | Arkadan | Önden | Kameralar |
 |---|---|---|
-| ![](00_foto_2_arka.png) | ![](00_foto_3_on.png) | ![](00_foto_4_esp.png) |
+| ![](Genel_Fotograflar/00_foto_2_arka.png) | ![](Genel_Fotograflar/00_foto_3_on.png) | ![](Genel_Fotograflar/00_foto_4_esp.png) |
 
 | Parçalara ayrılmış | Kablo yolu |
 |---|---|
-| ![](00_foto_5_ayrik.png) | ![](00_foto_6_kablo.png) |
+| ![](Genel_Fotograflar/00_foto_5_ayrik.png) | ![](Genel_Fotograflar/00_foto_6_kablo.png) |
+
+## Klasörler
+
+| Klasör | İçinde ne var |
+|---|---|
+| [1_Sase_ve_Tekerlekler](1_Sase_ve_Tekerlekler) | raylar, plakalar, güverteler, jant, lastik |
+| [2_Kapaklar_ve_Kameralar](2_Kapaklar_ve_Kameralar) | kapaklar, HuskyLens ve ESP32-CAM tutucuları |
+| [3_Kol](3_Kol) | döner taban, üst kol, ön kol |
+| [4_Kiskac](4_Kiskac) | kıskaç gövdesi, dişliler, parmaklar |
+| [Genel_Fotograflar](Genel_Fotograflar) | robotun genel görünümleri |
+| [Montaj_Defteri.pdf](Montaj_Defteri.pdf) | adım adım montaj |
 
 ## Önce bunu bas
 
@@ -45,55 +56,55 @@
 
 | Fotoğraf | Dosya | Ölçü (mm) | Adet |
 |---|---|---|---|
-| <img src="yan_ray_sol_x1.png" width="180"> | [yan_ray_sol_x1.stl](yan_ray_sol_x1.stl) | 245 × 28 × 13 | 1 |
-| <img src="yan_ray_sag_x1.png" width="180"> | [yan_ray_sag_x1.stl](yan_ray_sag_x1.stl) | 245 × 28 × 13 | 1 |
-| <img src="alt_plaka_on_x1.png" width="180"> | [alt_plaka_on_x1.stl](alt_plaka_on_x1.stl) | 121 × 81 × 3 | 1 |
-| <img src="alt_plaka_arka_x1.png" width="180"> | [alt_plaka_arka_x1.stl](alt_plaka_arka_x1.stl) | 121 × 81 × 3 | 1 |
-| <img src="ust_guverte_on_x1.png" width="180"> | [ust_guverte_on_x1.stl](ust_guverte_on_x1.stl) | 122 × 120 × 3 | 1 |
-| <img src="ust_guverte_arka_x1.png" width="180"> | [ust_guverte_arka_x1.stl](ust_guverte_arka_x1.stl) | 122 × 120 × 3 | 1 |
-| <img src="jant_x6.png" width="180"> | [jant_x6.stl](jant_x6.stl) | 52 × 52 × 29 | 6 |
-| <img src="lastik_x6.png" width="180"> | [lastik_x6.stl](lastik_x6.stl) | 65 × 65 × 26 | 6 |
-| <img src="kart_ayagi_5mm_x8.png" width="180"> | [kart_ayagi_5mm_x8.stl](kart_ayagi_5mm_x8.stl) | 6 × 6 × 5 | 8 |
+| <img src="1_Sase_ve_Tekerlekler/yan_ray_sol_x1.png" width="180"> | [yan_ray_sol_x1.stl](1_Sase_ve_Tekerlekler/yan_ray_sol_x1.stl) | 245 × 28 × 13 | 1 |
+| <img src="1_Sase_ve_Tekerlekler/yan_ray_sag_x1.png" width="180"> | [yan_ray_sag_x1.stl](1_Sase_ve_Tekerlekler/yan_ray_sag_x1.stl) | 245 × 28 × 13 | 1 |
+| <img src="1_Sase_ve_Tekerlekler/alt_plaka_on_x1.png" width="180"> | [alt_plaka_on_x1.stl](1_Sase_ve_Tekerlekler/alt_plaka_on_x1.stl) | 121 × 81 × 3 | 1 |
+| <img src="1_Sase_ve_Tekerlekler/alt_plaka_arka_x1.png" width="180"> | [alt_plaka_arka_x1.stl](1_Sase_ve_Tekerlekler/alt_plaka_arka_x1.stl) | 121 × 81 × 3 | 1 |
+| <img src="1_Sase_ve_Tekerlekler/ust_guverte_on_x1.png" width="180"> | [ust_guverte_on_x1.stl](1_Sase_ve_Tekerlekler/ust_guverte_on_x1.stl) | 122 × 120 × 3 | 1 |
+| <img src="1_Sase_ve_Tekerlekler/ust_guverte_arka_x1.png" width="180"> | [ust_guverte_arka_x1.stl](1_Sase_ve_Tekerlekler/ust_guverte_arka_x1.stl) | 122 × 120 × 3 | 1 |
+| <img src="1_Sase_ve_Tekerlekler/jant_x6.png" width="180"> | [jant_x6.stl](1_Sase_ve_Tekerlekler/jant_x6.stl) | 52 × 52 × 29 | 6 |
+| <img src="1_Sase_ve_Tekerlekler/lastik_x6.png" width="180"> | [lastik_x6.stl](1_Sase_ve_Tekerlekler/lastik_x6.stl) | 65 × 65 × 26 | 6 |
+| <img src="1_Sase_ve_Tekerlekler/kart_ayagi_5mm_x8.png" width="180"> | [kart_ayagi_5mm_x8.stl](1_Sase_ve_Tekerlekler/kart_ayagi_5mm_x8.stl) | 6 × 6 × 5 | 8 |
 
 ### Kapaklar ve kamera tutucuları
 
 | Fotoğraf | Dosya | Ölçü (mm) | Adet |
 |---|---|---|---|
-| <img src="yan_kapak_sol_x1.png" width="180"> | [yan_kapak_sol_x1.stl](yan_kapak_sol_x1.stl) | 238 × 25 × 11 | 1 |
-| <img src="yan_kapak_sag_x1.png" width="180"> | [yan_kapak_sag_x1.stl](yan_kapak_sag_x1.stl) | 238 × 25 × 11 | 1 |
-| <img src="on_kapak_x1.png" width="180"> | [on_kapak_x1.stl](on_kapak_x1.stl) | 50 × 82 × 10 | 1 |
-| <img src="arka_kapak_x1.png" width="180"> | [arka_kapak_x1.stl](arka_kapak_x1.stl) | 50 × 82 × 11 | 1 |
-| <img src="uno_kapagi_x1.png" width="180"> | [uno_kapagi_x1.stl](uno_kapagi_x1.stl) | 97 × 82 × 33 | 1 |
-| <img src="huskylens_ayak_x1.png" width="180"> | [huskylens_ayak_x1.stl](huskylens_ayak_x1.stl) | 65 × 75 × 66 | 1 |
-| <img src="huskylens_cerceve_x1.png" width="180"> | [huskylens_cerceve_x1.stl](huskylens_cerceve_x1.stl) | 50 × 69 × 6 | 1 |
-| <img src="huskylens_mandal_x2.png" width="180"> | [huskylens_mandal_x2.stl](huskylens_mandal_x2.stl) | 26 × 10 × 2 | 2 |
-| <img src="esp32cam_kutu_x1.png" width="180"> | [esp32cam_kutu_x1.stl](esp32cam_kutu_x1.stl) | 28 × 32 × 45 | 1 |
-| <img src="esp32cam_kapak_x1.png" width="180"> | [esp32cam_kapak_x1.stl](esp32cam_kapak_x1.stl) | 28 × 32 × 5 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/yan_kapak_sol_x1.png" width="180"> | [yan_kapak_sol_x1.stl](2_Kapaklar_ve_Kameralar/yan_kapak_sol_x1.stl) | 238 × 25 × 11 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/yan_kapak_sag_x1.png" width="180"> | [yan_kapak_sag_x1.stl](2_Kapaklar_ve_Kameralar/yan_kapak_sag_x1.stl) | 238 × 25 × 11 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/on_kapak_x1.png" width="180"> | [on_kapak_x1.stl](2_Kapaklar_ve_Kameralar/on_kapak_x1.stl) | 50 × 82 × 10 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/arka_kapak_x1.png" width="180"> | [arka_kapak_x1.stl](2_Kapaklar_ve_Kameralar/arka_kapak_x1.stl) | 50 × 82 × 11 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/uno_kapagi_x1.png" width="180"> | [uno_kapagi_x1.stl](2_Kapaklar_ve_Kameralar/uno_kapagi_x1.stl) | 97 × 82 × 33 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/huskylens_ayak_x1.png" width="180"> | [huskylens_ayak_x1.stl](2_Kapaklar_ve_Kameralar/huskylens_ayak_x1.stl) | 65 × 75 × 66 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/huskylens_cerceve_x1.png" width="180"> | [huskylens_cerceve_x1.stl](2_Kapaklar_ve_Kameralar/huskylens_cerceve_x1.stl) | 50 × 69 × 6 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/huskylens_mandal_x2.png" width="180"> | [huskylens_mandal_x2.stl](2_Kapaklar_ve_Kameralar/huskylens_mandal_x2.stl) | 26 × 10 × 2 | 2 |
+| <img src="2_Kapaklar_ve_Kameralar/esp32cam_kutu_x1.png" width="180"> | [esp32cam_kutu_x1.stl](2_Kapaklar_ve_Kameralar/esp32cam_kutu_x1.stl) | 28 × 32 × 45 | 1 |
+| <img src="2_Kapaklar_ve_Kameralar/esp32cam_kapak_x1.png" width="180"> | [esp32cam_kapak_x1.stl](2_Kapaklar_ve_Kameralar/esp32cam_kapak_x1.stl) | 28 × 32 × 5 | 1 |
 
 ### Kol
 
 | Fotoğraf | Dosya | Ölçü (mm) | Adet |
 |---|---|---|---|
-| <img src="taban_halkasi_x1.png" width="180"> | [taban_halkasi_x1.stl](taban_halkasi_x1.stl) | 93 × 86 × 16 | 1 |
-| <img src="doner_taban_x1.png" width="180"> | [doner_taban_x1.stl](doner_taban_x1.stl) | 86 × 86 × 62 | 1 |
-| <img src="ust_kol_sol_x1.png" width="180"> | [ust_kol_sol_x1.stl](ust_kol_sol_x1.stl) | 110 × 28 × 4 | 1 |
-| <img src="ust_kol_sag_x1.png" width="180"> | [ust_kol_sag_x1.stl](ust_kol_sag_x1.stl) | 110 × 28 × 4 | 1 |
-| <img src="ust_kol_kablo_kanali_x1.png" width="180"> | [ust_kol_kablo_kanali_x1.stl](ust_kol_kablo_kanali_x1.stl) | 27 × 19 × 53 | 1 |
-| <img src="on_kol_sol_x1.png" width="180"> | [on_kol_sol_x1.stl](on_kol_sol_x1.stl) | 94 × 24 × 3 | 1 |
-| <img src="on_kol_sag_x1.png" width="180"> | [on_kol_sag_x1.stl](on_kol_sag_x1.stl) | 94 × 24 × 3 | 1 |
-| <img src="on_kol_kablo_kanali_x1.png" width="180"> | [on_kol_kablo_kanali_x1.stl](on_kol_kablo_kanali_x1.stl) | 42 × 19 × 33 | 1 |
+| <img src="3_Kol/taban_halkasi_x1.png" width="180"> | [taban_halkasi_x1.stl](3_Kol/taban_halkasi_x1.stl) | 93 × 86 × 16 | 1 |
+| <img src="3_Kol/doner_taban_x1.png" width="180"> | [doner_taban_x1.stl](3_Kol/doner_taban_x1.stl) | 86 × 86 × 62 | 1 |
+| <img src="3_Kol/ust_kol_sol_x1.png" width="180"> | [ust_kol_sol_x1.stl](3_Kol/ust_kol_sol_x1.stl) | 110 × 28 × 4 | 1 |
+| <img src="3_Kol/ust_kol_sag_x1.png" width="180"> | [ust_kol_sag_x1.stl](3_Kol/ust_kol_sag_x1.stl) | 110 × 28 × 4 | 1 |
+| <img src="3_Kol/ust_kol_kablo_kanali_x1.png" width="180"> | [ust_kol_kablo_kanali_x1.stl](3_Kol/ust_kol_kablo_kanali_x1.stl) | 27 × 19 × 53 | 1 |
+| <img src="3_Kol/on_kol_sol_x1.png" width="180"> | [on_kol_sol_x1.stl](3_Kol/on_kol_sol_x1.stl) | 94 × 24 × 3 | 1 |
+| <img src="3_Kol/on_kol_sag_x1.png" width="180"> | [on_kol_sag_x1.stl](3_Kol/on_kol_sag_x1.stl) | 94 × 24 × 3 | 1 |
+| <img src="3_Kol/on_kol_kablo_kanali_x1.png" width="180"> | [on_kol_kablo_kanali_x1.stl](3_Kol/on_kol_kablo_kanali_x1.stl) | 42 × 19 × 33 | 1 |
 
 ### Kıskaç
 
 | Fotoğraf | Dosya | Ölçü (mm) | Adet |
 |---|---|---|---|
-| <img src="kiskac_govde_x1.png" width="180"> | [kiskac_govde_x1.stl](kiskac_govde_x1.stl) | 61 × 59 × 22 | 1 |
-| <img src="disli_kol_sol_x1.png" width="180"> | [disli_kol_sol_x1.stl](disli_kol_sol_x1.stl) | 49 × 30 × 5 | 1 |
-| <img src="disli_kol_sag_x1.png" width="180"> | [disli_kol_sag_x1.stl](disli_kol_sag_x1.stl) | 49 × 30 × 5 | 1 |
-| <img src="takip_kolu_x2.png" width="180"> | [takip_kolu_x2.stl](takip_kolu_x2.stl) | 38 × 8 × 5 | 2 |
-| <img src="parmak_sol_x1.png" width="180"> | [parmak_sol_x1.stl](parmak_sol_x1.stl) | 53 × 21 × 15 | 1 |
-| <img src="parmak_sag_x1.png" width="180"> | [parmak_sag_x1.stl](parmak_sag_x1.stl) | 53 × 21 × 15 | 1 |
-| <img src="kiskac_burc_x3.png" width="180"> | [kiskac_burc_x3.stl](kiskac_burc_x3.stl) | 7 × 7 × 7 | 3 |
+| <img src="4_Kiskac/kiskac_govde_x1.png" width="180"> | [kiskac_govde_x1.stl](4_Kiskac/kiskac_govde_x1.stl) | 61 × 59 × 22 | 1 |
+| <img src="4_Kiskac/disli_kol_sol_x1.png" width="180"> | [disli_kol_sol_x1.stl](4_Kiskac/disli_kol_sol_x1.stl) | 49 × 30 × 5 | 1 |
+| <img src="4_Kiskac/disli_kol_sag_x1.png" width="180"> | [disli_kol_sag_x1.stl](4_Kiskac/disli_kol_sag_x1.stl) | 49 × 30 × 5 | 1 |
+| <img src="4_Kiskac/takip_kolu_x2.png" width="180"> | [takip_kolu_x2.stl](4_Kiskac/takip_kolu_x2.stl) | 38 × 8 × 5 | 2 |
+| <img src="4_Kiskac/parmak_sol_x1.png" width="180"> | [parmak_sol_x1.stl](4_Kiskac/parmak_sol_x1.stl) | 53 × 21 × 15 | 1 |
+| <img src="4_Kiskac/parmak_sag_x1.png" width="180"> | [parmak_sag_x1.stl](4_Kiskac/parmak_sag_x1.stl) | 53 × 21 × 15 | 1 |
+| <img src="4_Kiskac/kiskac_burc_x3.png" width="180"> | [kiskac_burc_x3.stl](4_Kiskac/kiskac_burc_x3.stl) | 7 × 7 × 7 | 3 |
 
 ## Satın alınacaklar
 
