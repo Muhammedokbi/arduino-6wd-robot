@@ -1,1 +1,127 @@
-# arduino-6wd-robot
+# 6 tekerlekli Arduino robot
+
+![Robotun genel görünümü](00_foto_1_genel.png)
+
+6 sarı TT motorla yürüyen, süspansiyonsuz, 4 eksenli kollu ve kıskaçlı robot. HuskyLens şerit takibi için yere, ESP32-CAM ileriye bakar. Kablolar gövdenin ve kolun içinden geçer.
+
+- Şase 245 mm, tekerleklerle genişlik 188 mm, tekerlek çapı 65 mm
+- 34 çeşit parça, toplam 55 baskı
+- Her `.stl` dosyasının yanında aynı adlı fotoğrafı var; `_x6` altı adet basılacağını gösterir
+
+> Tasarım bilgisayarda çakışma, vida hizası, denge ve tork açısından kontrol edildi. Henüz basılıp denenmedi.
+
+| Arkadan | Önden | Kameralar |
+|---|---|---|
+| ![](00_foto_2_arka.png) | ![](00_foto_3_on.png) | ![](00_foto_4_esp.png) |
+
+| Parçalara ayrılmış | Kablo yolu |
+|---|---|
+| ![](00_foto_5_ayrik.png) | ![](00_foto_6_kablo.png) |
+
+## Önce bunu bas
+
+`yan_ray_sol_x1.stl` tek başına basılıp bir sarı motorla denenmeli. Vida deliklerinin mile uzaklığı 20,5 mm varsayıldı; delikler yarıklı olduğu için yaklaşık 1,5 mm sapmayı karşılar. MG996R'nin flans yüksekliği ile HuskyLens ve ESP32-CAM kartlarının ölçüleri de markaya göre değişebilir.
+
+## Baskı ayarları
+
+- PLA+ veya PETG, 0,2 mm katman, 4 duvar, %25 dolgu. `lastik` için TPU.
+- Birim mm, ölçek %100. Parçalar tablaya doğru yüzüyle yatırılmıştır.
+- 220 × 220 mm tabla yeter; yan raylar ve yan kapaklar çapraz konur.
+- Destek: `doner_taban`, `on_kol_kablo_kanali`, `huskylens_ayak`.
+- Hazır 65 mm TT motor tekerleği kullanılırsa `jant` ve `lastik` basılmaz.
+
+## Parçalar
+
+### Şase ve tekerlekler
+
+| Fotoğraf | Dosya | Ölçü (mm) | Adet |
+|---|---|---|---|
+| <img src="yan_ray_sol_x1.png" width="180"> | [yan_ray_sol_x1.stl](yan_ray_sol_x1.stl) | 245 × 28 × 13 | 1 |
+| <img src="yan_ray_sag_x1.png" width="180"> | [yan_ray_sag_x1.stl](yan_ray_sag_x1.stl) | 245 × 28 × 13 | 1 |
+| <img src="alt_plaka_on_x1.png" width="180"> | [alt_plaka_on_x1.stl](alt_plaka_on_x1.stl) | 121 × 81 × 3 | 1 |
+| <img src="alt_plaka_arka_x1.png" width="180"> | [alt_plaka_arka_x1.stl](alt_plaka_arka_x1.stl) | 121 × 81 × 3 | 1 |
+| <img src="ust_guverte_on_x1.png" width="180"> | [ust_guverte_on_x1.stl](ust_guverte_on_x1.stl) | 122 × 120 × 3 | 1 |
+| <img src="ust_guverte_arka_x1.png" width="180"> | [ust_guverte_arka_x1.stl](ust_guverte_arka_x1.stl) | 122 × 120 × 3 | 1 |
+| <img src="jant_x6.png" width="180"> | [jant_x6.stl](jant_x6.stl) | 52 × 52 × 29 | 6 |
+| <img src="lastik_x6.png" width="180"> | [lastik_x6.stl](lastik_x6.stl) | 65 × 65 × 26 | 6 |
+| <img src="kart_ayagi_5mm_x8.png" width="180"> | [kart_ayagi_5mm_x8.stl](kart_ayagi_5mm_x8.stl) | 6 × 6 × 5 | 8 |
+
+### Kapaklar ve kamera tutucuları
+
+| Fotoğraf | Dosya | Ölçü (mm) | Adet |
+|---|---|---|---|
+| <img src="yan_kapak_sol_x1.png" width="180"> | [yan_kapak_sol_x1.stl](yan_kapak_sol_x1.stl) | 238 × 25 × 11 | 1 |
+| <img src="yan_kapak_sag_x1.png" width="180"> | [yan_kapak_sag_x1.stl](yan_kapak_sag_x1.stl) | 238 × 25 × 11 | 1 |
+| <img src="on_kapak_x1.png" width="180"> | [on_kapak_x1.stl](on_kapak_x1.stl) | 50 × 82 × 10 | 1 |
+| <img src="arka_kapak_x1.png" width="180"> | [arka_kapak_x1.stl](arka_kapak_x1.stl) | 50 × 82 × 11 | 1 |
+| <img src="uno_kapagi_x1.png" width="180"> | [uno_kapagi_x1.stl](uno_kapagi_x1.stl) | 97 × 82 × 33 | 1 |
+| <img src="huskylens_ayak_x1.png" width="180"> | [huskylens_ayak_x1.stl](huskylens_ayak_x1.stl) | 65 × 75 × 66 | 1 |
+| <img src="huskylens_cerceve_x1.png" width="180"> | [huskylens_cerceve_x1.stl](huskylens_cerceve_x1.stl) | 50 × 69 × 6 | 1 |
+| <img src="huskylens_mandal_x2.png" width="180"> | [huskylens_mandal_x2.stl](huskylens_mandal_x2.stl) | 26 × 10 × 2 | 2 |
+| <img src="esp32cam_kutu_x1.png" width="180"> | [esp32cam_kutu_x1.stl](esp32cam_kutu_x1.stl) | 28 × 32 × 45 | 1 |
+| <img src="esp32cam_kapak_x1.png" width="180"> | [esp32cam_kapak_x1.stl](esp32cam_kapak_x1.stl) | 28 × 32 × 5 | 1 |
+
+### Kol
+
+| Fotoğraf | Dosya | Ölçü (mm) | Adet |
+|---|---|---|---|
+| <img src="taban_halkasi_x1.png" width="180"> | [taban_halkasi_x1.stl](taban_halkasi_x1.stl) | 93 × 86 × 16 | 1 |
+| <img src="doner_taban_x1.png" width="180"> | [doner_taban_x1.stl](doner_taban_x1.stl) | 86 × 86 × 62 | 1 |
+| <img src="ust_kol_sol_x1.png" width="180"> | [ust_kol_sol_x1.stl](ust_kol_sol_x1.stl) | 110 × 28 × 4 | 1 |
+| <img src="ust_kol_sag_x1.png" width="180"> | [ust_kol_sag_x1.stl](ust_kol_sag_x1.stl) | 110 × 28 × 4 | 1 |
+| <img src="ust_kol_kablo_kanali_x1.png" width="180"> | [ust_kol_kablo_kanali_x1.stl](ust_kol_kablo_kanali_x1.stl) | 27 × 19 × 53 | 1 |
+| <img src="on_kol_sol_x1.png" width="180"> | [on_kol_sol_x1.stl](on_kol_sol_x1.stl) | 94 × 24 × 3 | 1 |
+| <img src="on_kol_sag_x1.png" width="180"> | [on_kol_sag_x1.stl](on_kol_sag_x1.stl) | 94 × 24 × 3 | 1 |
+| <img src="on_kol_kablo_kanali_x1.png" width="180"> | [on_kol_kablo_kanali_x1.stl](on_kol_kablo_kanali_x1.stl) | 42 × 19 × 33 | 1 |
+
+### Kıskaç
+
+| Fotoğraf | Dosya | Ölçü (mm) | Adet |
+|---|---|---|---|
+| <img src="kiskac_govde_x1.png" width="180"> | [kiskac_govde_x1.stl](kiskac_govde_x1.stl) | 61 × 59 × 22 | 1 |
+| <img src="disli_kol_sol_x1.png" width="180"> | [disli_kol_sol_x1.stl](disli_kol_sol_x1.stl) | 49 × 30 × 5 | 1 |
+| <img src="disli_kol_sag_x1.png" width="180"> | [disli_kol_sag_x1.stl](disli_kol_sag_x1.stl) | 49 × 30 × 5 | 1 |
+| <img src="takip_kolu_x2.png" width="180"> | [takip_kolu_x2.stl](takip_kolu_x2.stl) | 38 × 8 × 5 | 2 |
+| <img src="parmak_sol_x1.png" width="180"> | [parmak_sol_x1.stl](parmak_sol_x1.stl) | 53 × 21 × 15 | 1 |
+| <img src="parmak_sag_x1.png" width="180"> | [parmak_sag_x1.stl](parmak_sag_x1.stl) | 53 × 21 × 15 | 1 |
+| <img src="kiskac_burc_x3.png" width="180"> | [kiskac_burc_x3.stl](kiskac_burc_x3.stl) | 7 × 7 × 7 | 3 |
+
+## Satın alınacaklar
+
+| Parça | Adet |
+|---|---|
+| Sarı TT motor (1:48) | 6 |
+| Arduino Uno | 1 |
+| L298N motor sürücü | 1 |
+| MG996R servo (taban, omuz) ve 25T alüminyum disk horn | 2 |
+| MG90S servo (dirsek, bilek, kıskaç), kendi hornlarıyla | 3 |
+| HuskyLens SEN0305 | 1 |
+| ESP32-CAM (AI-Thinker) | 1 |
+| 2 × 18650 pil yuvası ve pilleri | 1 |
+| 5 V UBEC, en az 5 A | 1 |
+| KCD1 anahtar, 19 × 13 mm | 1 |
+| Pirinç mesafe M3 × 25 | 8 |
+| M3 vida (8, 12, 16, 20, 30 mm), M3 somun ve fiberli somun | set |
+
+## Elektrik
+
+- Servolar ve ESP32-CAM, Arduino'nun 5V pininden değil UBEC'ten beslenir. Bütün GND'ler birleşir.
+- HuskyLens I2C ile bağlanır: SDA → A4, SCL → A5.
+- Tek L298N'de her tarafta 3 motor paraleldir. Üçü birden sıkışırsa sürücünün 2 A sınırı aşılabilir.
+
+## Kablo yolu
+
+Kıskaç → ön kol kanalı → üst kol kanalı → döner tabandaki baca → halkanın içi → alt kat → güverte yarığı → Uno kapağının içi. Eklemlerde 3-4 cm pay bırakılır.
+
+## Kol sınırları
+
+| Eklem | Açı aralığı |
+|---|---|
+| Taban | -90° … +90° |
+| Omuz | 0° … 150° |
+| Dirsek | -110° … +30° |
+| Bilek | -90° … +80° |
+
+- Yerden alma: omuz 14,5°, dirsek -61,5°, bilek -43°. Önce 40,5 / -61,5 / -69, sonra 29,6 / -66 / -53 üzerinden inilir.
+- Aralığın içinde de kolun HuskyLens tutucusuna değdiği pozlar var: 30 / -85 / -70 ve taban 35° iken 75 / -110 / -60. Kodda bunlar engellenmeli.
+- Kol tam uzanmışken yük 30 gramı geçmemeli.
