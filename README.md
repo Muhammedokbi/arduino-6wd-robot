@@ -8,7 +8,7 @@
 - 34 çeşit parça, toplam 55 baskı
 - Her `.stl` dosyasının yanında aynı adlı fotoğrafı var; `_x6` altı adet basılacağını gösterir
 
-> Tasarım bilgisayarda çakışma, vida hizası, denge ve tork açısından kontrol edildi. Henüz basılıp denenmedi.
+> Tasarım bilgisayarda çakışma, vida hizası, denge ve tork açısından kontrol edildi. Bütün robot henüz gerçekte kurulmadı.
 
 | Arkadan | Önden | Kameralar |
 |---|---|---|
@@ -24,9 +24,12 @@
 
 ## Montaj
 
-Yan rayların ve alt plaka önün birleştirilmesi: [Montaj_Defteri_1_Sase_On.pdf](Montaj_Defteri_1_Sase_On.pdf)
+[Montaj_Defteri.pdf](Montaj_Defteri.pdf): 48 sayfa, 41 adım. Bütün parçalar, vidalar, kablo bağlantısı ve ilk deneme sırayla ve fotoğraflı.
 
-İlk sürüm `yan_ray` dosyalarında M3 somun yuvası yanlış yöndeydi, somun 0,4-0,6 mm kaçık kalıyordu. Buradaki dosyalar düzeltildi. İlk sürümü basılmış raylar için çözüm defterin 4. adımında.
+İki parçanın dosyası sonradan düzeltildi:
+
+- `yan_ray_sol`, `yan_ray_sag`: ilk sürümde M3 somun yuvası yanlış yöndeydi, somun 0,4-0,6 mm kaçık kalıyordu. İlk sürümü basılmış raylar için çözüm defterin 4. adımında.
+- `doner_taban`: omuz servosunun ve pivotun somunları için yuva eklendi. Eski sürümde servo takılınca bu somunlara erişilemiyordu.
 
 ## Baskı ayarları
 
@@ -106,8 +109,13 @@ Yan rayların ve alt plaka önün birleştirilmesi: [Montaj_Defteri_1_Sase_On.pd
 | 2 × 18650 pil yuvası ve pilleri | 1 |
 | 5 V UBEC, en az 5 A | 1 |
 | KCD1 anahtar, 19 × 13 mm | 1 |
-| Pirinç mesafe M3 × 25 | 8 |
-| M3 vida (8, 12, 16, 20, 30 mm), M3 somun ve fiberli somun | set |
+| Pirinç mesafe M3 × 25 + 6 (bir ucu dişi, bir ucu erkek) | 8 |
+| Servo uzatma kablosu, 30 cm | 3 |
+| Kondansatör 1000 µF, 10 V (servo hattı) | 1 |
+| M3 × 8 / 10 / 12 vida | 20 / 4 / 35 |
+| M3 × 12 havşa başlı vida | 2 |
+| M3 × 16 / 20 / 30 vida | 14 / 3 / 12 |
+| M3 somun / fiberli somun | 56 / 10 |
 
 ## Elektrik
 
