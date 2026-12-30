@@ -22,6 +22,12 @@
 
 `yan_ray_sol_x1.stl` tek başına basılıp bir sarı motorla denenmeli. Vida deliklerinin mile uzaklığı 20,5 mm varsayıldı; delikler yarıklı olduğu için yaklaşık 1,5 mm sapmayı karşılar. MG996R'nin flans yüksekliği ile HuskyLens ve ESP32-CAM kartlarının ölçüleri de markaya göre değişebilir.
 
+## Montaj
+
+Yan rayların ve alt plaka önün birleştirilmesi: [Montaj_Defteri_1_Sase_On.pdf](Montaj_Defteri_1_Sase_On.pdf)
+
+İlk sürüm `yan_ray` dosyalarında M3 somun yuvası yanlış yöndeydi, somun 0,4-0,6 mm kaçık kalıyordu. Buradaki dosyalar düzeltildi. İlk sürümü basılmış raylar için çözüm defterin 4. adımında.
+
 ## Baskı ayarları
 
 - PLA+ veya PETG, 0,2 mm katman, 4 duvar, %25 dolgu. `lastik` için TPU.
