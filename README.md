@@ -150,3 +150,15 @@ Kıskaç → ön kol kanalı → üst kol kanalı → döner tabandaki baca → 
 - Yerden alma: omuz 14,5°, dirsek -61,5°, bilek -43°. Önce 40,5 / -61,5 / -69, sonra 29,6 / -66 / -53 üzerinden inilir.
 - Aralığın içinde de kolun HuskyLens tutucusuna değdiği pozlar var: 30 / -85 / -70 ve taban 35° iken 75 / -110 / -60. Kodda bunlar engellenmeli.
 - Kol tam uzanmışken yük 30 gramı geçmemeli.
+
+## Lisans ve izin
+
+Telif hakkı (c) 2027 Muhammed Okbi. Bu proje [PolyForm Noncommercial 1.0.0](LICENSE) lisansıyla paylaşılır.
+
+- **Serbest:** kişisel, okul ve araştırma amaçlı, ticari olmayan kullanım.
+- **İsim kalır:** paylaşılan her kopyada, değiştirilmiş olsa bile, lisans ve şu satır bulunmalıdır:
+  `Required Notice: Copyright (c) 2027 Muhammed Okbi (https://github.com/Muhammedokbi)`
+- **İzin gerekir:** para kazanmak için veya şirkette kullanmadan önce yazılı izin alınmalıdır. İletişim: [https://muhammedokbi.github.io/profile/](https://muhammedokbi.github.io/profile/)
+- Başkalarına ait kütüphane, model, görsel ve yazı tipleri bu lisansa girmez, kendi lisanslarında kalır.
+
+**English:** Free for noncommercial use if the license and the notice line above are kept. Commercial use needs prior written permission: [contact](https://muhammedokbi.github.io/profile/). Third-party parts keep their own licenses.
